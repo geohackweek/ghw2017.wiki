@@ -1,14 +1,15 @@
 #  geohackweek 2017 Wiki
 
 ### Quick Info
-- Geohackweek will take place **Mon-Fri, Sept 11-15** in the **eScience Institute's Data Science Studio**, located on the 6th floor of the **[Physics/Astronomy Tower](http://osm.org/go/WIdQNqJT2-?layers=C&m=)** at the University of Washington.
+- Geohackweek will take place **Mon-Fri, Sept 11-15** in two locations: (1) the **eScience Institute's Data Science Studio**, located on the 6th floor of the **[Physics/Astronomy Tower](http://osm.org/go/WIdQNqJT2-?layers=C&m=)**, and (2) the Odegaard Library **[Active Learning Classroom](http://www.lib.washington.edu/ougl/learning-spaces/active-learning-classrooms)**, both located on the University of Washington campus.
 - Doors open at 8:15 am each morning (Monday-Friday). Breakfast and coffee will be provided until 9 am and we will start the morning sessions at **9:00 am sharp.** 
 - due to space limitations, only registered geohack participants will be allowed to attend the tutorials and open working sessions.
 - participants are expected to attend all scheduled geohack activities. Contact an organizer if any circumstances prevent you from attending.
 
 ### Food
 - Breakfast and lunch is provided for all days. Coffee and snacks will be available throughout each day.
-- Dinner and drinks will be provided on Monday. There will be a reception on Wednesday evening with drinks provided. Participants are expected to take care of their own dinners Tuesday through Friday.
+- Dinner and drinks will be provided on Monday. 
+- Participants are expected to take care of their own dinners Tuesday through Friday.
 - If you plan to drink alcohol at our catered events, please be sure to bring ID as the bartenders are required to check.
 - contact an organizer if you have dietary restrictions and we can provide additional information.
 
