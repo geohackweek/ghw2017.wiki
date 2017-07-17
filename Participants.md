@@ -6,7 +6,7 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/cbev)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/claire-beveridge-pe-93a9b513/)
 
-- [David Rounce](davidrounce.weebly.com) ([University of Alaska Fairbanks](http://www.gi.alaska.edu/research/snow-ice-and-permafrost))
+- [David Rounce](http://davidrounce.weebly.com/) ([University of Alaska Fairbanks](http://www.gi.alaska.edu/research/snow-ice-and-permafrost))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/drounce)
 
 - [Geoff Bohling](http://www.kgs.ku.edu/General/Personnel/abc/bohling.html) ([Kansas Geological Survey, University of Kansas](http://www.kgs.ku.edu))
