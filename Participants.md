@@ -13,7 +13,7 @@
 
 - [Hans-Peter Marshall](cgiss.boisestate.edu/~hpm/) ([Cryosphere Geophysics And Remote Sensing (CryoGARS) group, Department of Geosciences, Boise State University](earth.boisestate.edu/cryogars/))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/hpmarshall)
-[![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/@nowradar)
+[![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/nowradar)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/hpmarshall/)
 
 - [Hillary Scannell](https://www.pmel.noaa.gov/people/hillary-scannell) ([University of Washington, School of Oceanography and NOAA Pacific Marine Environmental Laboratory](https://www.ocean.washington.edu))
