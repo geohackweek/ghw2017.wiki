@@ -24,3 +24,8 @@
 - Lisa Scheurer
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/lmscheurer )
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/lmscheurer/)
+
+- Taryn Black ([Department of Earth and Space Sciences, University of Washington](http://www.ess.washington.edu/))
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/tarynblack)
+[![twitter icon](https://geohackweek.github.io/img/linkedin-black.png)](https://twitter.com/taryneblack)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/https://www.linkedin.com/in/tarynblack/)
