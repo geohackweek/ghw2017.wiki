@@ -20,7 +20,7 @@
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/snowradar)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/hpmarshall/)
 
-- [Hillary Scannell](https://www.pmel.noaa.gov/people/hillary-scannell) ([University of Washington, School of Oceanography and NOAA Pacific Marine Environmental Laboratory](https://www.ocean.washington.edu))
+- [Hillary](https://www.pmel.noaa.gov/people/hillary-scannell) [Scannell](https://www.pmel.noaa.gov/people/hillary-scannell) ([University of Washington, School of Oceanography](https://www.ocean.washington.edu), [NOAA Pacific Marine Environmental Laboratory](https://www.pmel.noaa.gov))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/hscannell)
 [![twitter icon](https://geohackweek.github.io/img/linkedin-black.png)](https://twitter.com/HillaryScannell)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/hillary-scannell/)
