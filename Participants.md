@@ -9,6 +9,10 @@
 - [David Rounce](http://davidrounce.weebly.com/) ([University of Alaska Fairbanks](http://www.gi.alaska.edu/research/snow-ice-and-permafrost))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/drounce)
 
+- [Fernando Paolo](http://fspaolo.net) ([Jet Propulsion Laboratory](https://www.jpl.nasa.gov/), [Caltech](https://www.caltech.edu/))
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/fspaolo/)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/fspaolo/)
+
 - [Geoff Bohling](http://www.kgs.ku.edu/General/Personnel/abc/bohling.html) ([Kansas Geological Survey, University of Kansas](http://www.kgs.ku.edu))
 
 - [Hans-Peter Marshall](cgiss.boisestate.edu/~hpm/) ([Cryosphere Geophysics And Remote Sensing (CryoGARS) group, Department of Geosciences, Boise State University](earth.boisestate.edu/cryogars/))
