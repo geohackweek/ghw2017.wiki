@@ -9,6 +9,11 @@
 - [David Rounce](http://davidrounce.weebly.com/) ([University of Alaska Fairbanks](http://www.gi.alaska.edu/research/snow-ice-and-permafrost))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/drounce)
 
+- Erin Haacker ([University of Nebraska - Lincoln](waterforfood.nebraska.edu/blog/2017/02/17/erin-haacker/))
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/ehaacker)
+[![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/HydroHaacker)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/erin-haacker)
+
 - [Fernando Paolo](http://fspaolo.net) ([Jet Propulsion Laboratory](https://www.jpl.nasa.gov/), [Caltech](https://www.caltech.edu/))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/fspaolo/)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/fspaolo/)
