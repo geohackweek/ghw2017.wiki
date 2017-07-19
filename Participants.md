@@ -29,6 +29,10 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/lmscheurer )
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/lmscheurer/)
 
+- [Perry Spector](https://sites.google.com/site/spectorp/) ([University of Washington, Department of Earth and Space Sciences](http://www.ess.washington.edu/))
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/spectorp)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/perry-spector-36567477/)
+
 - Taryn Black ([Department of Earth and Space Sciences, University of Washington](http://www.ess.washington.edu/))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/tarynblack)
 [![twitter icon](https://geohackweek.github.io/img/linkedin-black.png)](https://twitter.com/taryneblack)
