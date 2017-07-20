@@ -20,7 +20,7 @@
 
 - [Geoff Bohling](http://www.kgs.ku.edu/General/Personnel/abc/bohling.html) ([Kansas Geological Survey, University of Kansas](http://www.kgs.ku.edu))
 
-- [Hans-Peter Marshall](cgiss.boisestate.edu/~hpm/) ([Cryosphere Geophysics And Remote Sensing (CryoGARS) group, Department of Geosciences, Boise State University](earth.boisestate.edu/cryogars/))
+- [Hans-Peter Marshall](http://cgiss.boisestate.edu/~hpm/) ([Cryosphere Geophysics And Remote Sensing (CryoGARS) group, Department of Geosciences, Boise State University](https://earth.boisestate.edu/cryogars/))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/hpmarshall)
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/snowradar)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/hpmarshall/)
