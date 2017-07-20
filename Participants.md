@@ -2,7 +2,10 @@
 
 ## Geohackweek Participant list: 2017
 
-- [Claire Beveridge ](https://about.me/clairebev) ([University of Washington, Civil & Environmental Engineering](https://www.ce.washington.edu/))
+- Allison Anderson ([University of Washington Libraries](http://www.lib.washington.edu/))
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/albanderson)
+
+- [Claire Beveridge](https://about.me/clairebev) ([University of Washington, Civil & Environmental Engineering](https://www.ce.washington.edu/))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/cbev)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/claire-beveridge-pe-93a9b513/)
 
