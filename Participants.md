@@ -19,6 +19,7 @@
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/fspaolo/)
 
 - [Geoff Bohling](http://www.kgs.ku.edu/General/Personnel/abc/bohling.html) ([Kansas Geological Survey, University of Kansas](http://www.kgs.ku.edu))
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/gcb63)
 
 - [Hans-Peter Marshall](http://cgiss.boisestate.edu/~hpm/) ([Cryosphere Geophysics And Remote Sensing (CryoGARS) group, Department of Geosciences, Boise State University](https://earth.boisestate.edu/cryogars/))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/hpmarshall)
