@@ -35,7 +35,7 @@
 
 - [Hillary](https://www.ocean.washington.edu/home/Hillary%20Scannell) [Scannell](https://www.pmel.noaa.gov/people/hillary-scannell) ([University of Washington, School of Oceanography](https://www.ocean.washington.edu), [NOAA Pacific Marine Environmental Laboratory](https://www.pmel.noaa.gov))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/hscannell)
-[![twitter icon](https://geohackweek.github.io/img/linkedin-black.png)](https://twitter.com/HillaryScannell)
+[![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/HillaryScannell)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/hillary-scannell/)
 
 - Lisa Scheurer
