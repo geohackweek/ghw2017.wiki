@@ -53,3 +53,6 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/tarynblack)
 [![twitter icon](https://geohackweek.github.io/img/linkedin-black.png)](https://twitter.com/taryneblack)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/tarynblack/)
+
+- Yee Mey Seah ([University of Washington Bothell, School of STEM](https://www.uwb.edu/stem))
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://www.github.com/yeemey)
