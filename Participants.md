@@ -42,6 +42,9 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/lmscheurer )
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/lmscheurer/)
 
+- [Matt Dunbar](https://csde.washington.edu/staff/matt-dunbar/) ([University of Washington, Center for Studies in Demography and Ecology](https://csde.washington.edu/)
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/mddunbar)
+
 - [Perry Spector](https://sites.google.com/site/spectorp/) ([University of Washington, Department of Earth and Space Sciences](http://www.ess.washington.edu/))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/spectorp)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/perry-spector-36567477/)
