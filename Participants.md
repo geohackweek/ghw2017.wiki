@@ -25,6 +25,10 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/fspaolo/)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/fspaolo/)
 
+- Friedrich Knuth ([Ocean Observatories Initiative's Cabled Array, Department of Marine and Coastal Sciences, Rutgers University](https://marine.rutgers.edu/main/friedrich-knuth))
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/friedrichknuth)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/friedrich-knuth-3b097310b/)
+
 - [Geoff Bohling](http://www.kgs.ku.edu/General/Personnel/abc/bohling.html) ([Kansas Geological Survey, University of Kansas](http://www.kgs.ku.edu))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/gcb63)
 
