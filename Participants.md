@@ -42,6 +42,10 @@
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/HillaryScannell)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/hillary-scannell/)
 
+- [Jacob Steinberg]( https://jakesteinberg.github.io) ([University of Washington, School of Oceanography](https://www.ocean.washington.edu))
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/jakesteinberg)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/jacobmsteinberg/)
+
 - Lisa Scheurer
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/lmscheurer )
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/lmscheurer/)
