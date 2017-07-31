@@ -16,6 +16,10 @@
 - [David Rounce](http://davidrounce.weebly.com/) ([University of Alaska Fairbanks](http://www.gi.alaska.edu/research/snow-ice-and-permafrost))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/drounce)
 
+- Emily Baker ([USGS - Alaska Science Center](https://www2.usgs.gov/climate_landuse/clu_rd/glacierstudies/default.asp))
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/ehbaker)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/emily-baker-032617106/)
+
 - Erin Haacker ([University of Nebraska - Lincoln](http://waterforfood.nebraska.edu/blog/2017/02/17/erin-haacker/))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/ehaacker)
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/HydroHaacker)
