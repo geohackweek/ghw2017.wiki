@@ -2,6 +2,11 @@
 
 ## Geohackweek Participant list: 2017
 
+- Aji John ([UW Biology](https://www.biology.washington.edu))
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/ajijohn)
+[![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/_ajijohn)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/ajijohn/)
+
 - Allison Anderson ([University of Washington Libraries](http://www.lib.washington.edu/))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/albanderson)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/allison-anderson-ba005a8/)
