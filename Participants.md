@@ -66,9 +66,13 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/spectorp)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/perry-spector-36567477/)
 
+- [Scott Henderson](http://scottyhq.github.io) ([Earth and Space Sciences, University of Washington](https://www.ess.washington.edu))
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/jakesteinberg)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/scott-henderson-1a5666b4)
+
 - Taryn Black ([Department of Earth and Space Sciences, University of Washington](http://www.ess.washington.edu/))
-[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/tarynblack)
-[![twitter icon](https://geohackweek.github.io/img/linkedin-black.png)](https://twitter.com/taryneblack)
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/scottyhq)
+[![twitter icon](https://geohackweek.github.io/img/linkedin-black.png)](https://twitter.com/scotty_h_q)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/tarynblack/)
 
 - Yee Mey Seah ([University of Washington Bothell, School of STEM](https://www.uwb.edu/stem))
