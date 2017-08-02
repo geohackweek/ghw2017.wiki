@@ -76,5 +76,9 @@
 [![twitter icon](https://geohackweek.github.io/img/linkedin-black.png)](https://twitter.com/taryneblack)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/tarynblack/)
 
+- [Will Kochtitzky](http://willkochtitzky.wixsite.com/will-kochtitzky) ([University of Maine](http://climatechange.umaine.edu))
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/willkochtitzky)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/will-kochtitzky)
+
 - Yee Mey Seah ([University of Washington Bothell, School of STEM](https://www.uwb.edu/stem))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://www.github.com/yeemey)
