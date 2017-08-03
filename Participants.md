@@ -59,6 +59,10 @@
 - [Matt Dunbar](https://csde.washington.edu/staff/matt-dunbar/) ([University of Washington, Center for Studies in Demography and Ecology](https://csde.washington.edu/)
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/mddunbar)
 
+- [Nilesh Patil](https://nilesh-patil.github.io/) (University of Rochester, Goergen Institute for Data Science)
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/nilesh-patil)
+[![twitter icon](https://geohackweek.github.io/img/linkedin-black.png)](https://twitter.com/ensembledme)
+
 - [Perry Spector](https://sites.google.com/site/spectorp/) ([University of Washington, Department of Earth and Space Sciences](http://www.ess.washington.edu/))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/spectorp)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/perry-spector-36567477/)
