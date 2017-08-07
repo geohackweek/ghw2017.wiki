@@ -56,6 +56,10 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/lmscheurer )
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/lmscheurer/)
 
+- Mark Conrad ([University of Washington Bothell School of Business](https://www.uwb.edu/business), [Kagglesmith](https://www.meetup.com/Greater-Seattle-Kaggle-Meetup/events/242322643/), [eScience Institute](http://escience.washington.edu/))
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/Marktc1993)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/mark-conrad/)
+
 - [Matt Dunbar](https://csde.washington.edu/staff/matt-dunbar/) ([University of Washington, Center for Studies in Demography and Ecology](https://csde.washington.edu/)
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/mddunbar)
 
