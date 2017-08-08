@@ -65,7 +65,7 @@
 
 - [Nilesh Patil](https://nilesh-patil.github.io/) (University of Rochester, Goergen Institute for Data Science)
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/nilesh-patil)
-[![twitter icon](https://geohackweek.github.io/img/linkedin-black.png)](https://twitter.com/ensembledme)
+[![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/ensembledme)
 
 - [Perry Spector](https://sites.google.com/site/spectorp/) ([University of Washington, Department of Earth and Space Sciences](http://www.ess.washington.edu/))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/spectorp)
@@ -73,12 +73,12 @@
 
 - [Scott Henderson](http://scottyhq.github.io) ([Earth and Space Sciences, University of Washington](https://www.ess.washington.edu))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/scottyhq)
-[![twitter icon](https://geohackweek.github.io/img/linkedin-black.png)](https://twitter.com/scotty_h_q)
+[![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/scotty_h_q)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/scott-henderson-1a5666b4)
 
 - Taryn Black ([Department of Earth and Space Sciences, University of Washington](http://www.ess.washington.edu/))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/tarynblack/)
-[![twitter icon](https://geohackweek.github.io/img/linkedin-black.png)](https://twitter.com/taryneblack)
+[![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/taryneblack)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/tarynblack/)
 
 - [Will Kochtitzky](http://willkochtitzky.wixsite.com/will-kochtitzky) ([University of Maine](http://climatechange.umaine.edu))
