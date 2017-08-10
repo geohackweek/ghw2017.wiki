@@ -87,3 +87,7 @@
 
 - Yee Mey Seah ([University of Washington Bothell, School of STEM](https://www.uwb.edu/stem))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://www.github.com/yeemey)
+
+- Ying-Jung Chen ([University of California, Santa Barbara, Department of Geography](http://geog.ucsb.edu/))
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/hydrogeohc)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/ying-jung-helen-chen-8569663a/)
