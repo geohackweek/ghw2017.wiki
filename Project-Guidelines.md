@@ -4,7 +4,7 @@ During Geohackweek we will be facilitating open hacking sessions most of the aft
 
 ## What is hacking?
 
-Hacking is a session of focused, highly collaborative computer programming, in which we create conditions for rapid absorption of new ideas and methods. Visit our [hacking central](https://github.com/geohackweek/geohackweek.github.io/wiki/Hacking-Central) page for more specific information on this approach.
+Hacking is a session of focused, highly collaborative computer programming, in which we create conditions for rapid absorption of new ideas and methods. Visit our [hacking central](Hacking-Central) page for more specific information on this approach.
 
 Since hacking is by definition a collaborative process, we encourage you to form small teams (2-5 people) around a specific geospatial problem.
 
