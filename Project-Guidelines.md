@@ -16,7 +16,7 @@ Increasingly, research and software development is being conducted across groups
 * each team will identify:
   * a project lead, likely the person who pitched the idea, who has knowledge of the datasets and the specific problem to be explored
   * a data science lead from the pool of geohack instructors who has expertise in the data tools and methods
-* once formed, each team will be guided through exercises to help narrow in on a set of tasks that are doable within the 5 days. A brief project outline will be posted to GitHub, following the guidelines [here](https://github.com/geohackweek/ghw2017/tree/master/projects). 
+* once formed, each team will be guided through exercises to help narrow in on a set of tasks that are doable within the 5 days. A brief project outline will be posted to GitHub, following the guidelines [here](#ProjectGuidelines). 
 * Each morning will start with a daily stand-up meeting to check-in on progress and challenges
 * On day 3 we will have a mid-week project check-in 
 * On day 5 each team will present their work in a series of lightning talks. 
