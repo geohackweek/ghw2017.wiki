@@ -11,14 +11,14 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/albanderson)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/allison-anderson-ba005a8/)
 
-- Chase Dwelle University of Michigan
+- Chase Dwelle (University of Michigan)
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/chase-dwelle)
 
 - [Claire Beveridge](https://about.me/clairebev) ([University of Washington, Civil & Environmental Engineering](https://www.ce.washington.edu/))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/cbev)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/claire-beveridge-pe-93a9b513/)
 
-- Daria Akhbari University of Texas at Austin
+- Daria Akhbari (University of Texas at Austin)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/daria-akhbari-408b2198/)
 
 - [David Butman](https://thebutmanlab.com) ([University of Washington - School of Environmental and Forest Sciences](http://www.cfr.washington.edu/), [Civil and Environmental Engineering](https://www.ce.washington.edu/))
