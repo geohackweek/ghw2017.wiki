@@ -18,6 +18,9 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/cbev)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/claire-beveridge-pe-93a9b513/)
 
+- Daria Akhbari University of Texas at Austin
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/daria-akhbari-408b2198/)
+
 - [David Butman](https://thebutmanlab.com) ([University of Washington - School of Environmental and Forest Sciences](http://www.cfr.washington.edu/), [Civil and Environmental Engineering](https://www.ce.washington.edu/))
 
 - [David Rounce](http://davidrounce.weebly.com/) ([University of Alaska Fairbanks](http://www.gi.alaska.edu/research/snow-ice-and-permafrost))
