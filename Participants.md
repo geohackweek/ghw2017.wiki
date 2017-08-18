@@ -76,6 +76,9 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/spectorp)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/perry-spector-36567477/)
 
+- [Sara Lubkin](https://saralubkin.com/) ([NASA DEVELOP](https://develop.larc.nasa.gov/))
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/sara-lubkin/ )
+
 - [Scott Henderson](http://scottyhq.github.io) ([Earth and Space Sciences, University of Washington](https://www.ess.washington.edu))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/scottyhq)
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/scotty_h_q)
