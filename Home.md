@@ -21,9 +21,9 @@
 ### Pre-event preparation:
 - Please review our [Code of Conduct](Code of Conduct). 
 - Please arrive with your laptop ready for tutorial and project work, following our instructions [here](https://geohackweek.github.io/preliminary/). Contact us on Slack (#preliminary_setup) if you have any difficulties. Checklist:
-    - [X] Have you installed and successfully tested Docker? If you are not using Docker, do you have a working local version of Python installed (using conda?).
+    - [X] Do you have a working local version of Python installed (using conda?).
     - [X] Did you sign up for a Google Earth Engine account?
-    - [X] Did you request a SageMathCloud account?
     - [X] Do you have a GitHub account?
+    - [X] Did you successfully spin up a jupyter notebook in [Geohackweek Jupyter Hub](https://jupyterhub.cloudmaven.org/)?
 - If you haven't done so already, please add your name to the [Participants List](Participants) page (send information to @emily_keller on slack)
 - review the [Project Guidelines](Project-Guidelines) and begin communicating with organizers and other participants about possible project ideas
