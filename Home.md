@@ -26,4 +26,4 @@
     - [X] Do you have a GitHub account?
     - [X] Did you successfully spin up a jupyter notebook in [Geohackweek Jupyter Hub](https://jupyterhub.cloudmaven.org/)?
 - If you haven't done so already, please add your name to the [Participants List](Participants) page (send information to @emily_keller on slack)
-- review the [Project Guidelines](Project-Guidelines) and begin communicating with organizers and other participants about possible project ideas
+- Review the [Project Guidelines](Project-Guidelines) and begin communicating with organizers and other participants about possible project ideas
