@@ -80,6 +80,9 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/spectorp)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/perry-spector-36567477/)
 
+- Prajjwal Panday
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/pkp951)
+
 - [Sara Lubkin](https://saralubkin.com/) ([NASA DEVELOP](https://develop.larc.nasa.gov/))
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/sara-lubkin/ )
 
