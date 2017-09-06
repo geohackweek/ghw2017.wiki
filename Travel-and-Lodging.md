@@ -1,4 +1,4 @@
-The meeting will happen in the University of Washington's eScience [WRF Data Science Studio](http://escience.washington.edu/wrf-data-science-studio/) on the [6th floor of the Physics/Astronomy Tower] (https://www.google.com/maps/place/eScience+Institute).
+The meeting will happen in the [Odegaard Undergraduate Library](https://www.google.com/maps/place/Odegaard+Undergraduate+Library+(OUG)/@47.6564656,-122.3125347,17z/data=!3m1!4b1!4m5!3m4!1s0x549014f329bffff7:0x6efe7422cf2f2f93!8m2!3d47.656462!4d-122.310346) on the University of Washington campus. We will meet in the [Active Learning Classroom OUG 136](https://www.washington.edu/classroom/OUG+136).
 
 # Travel 
 
