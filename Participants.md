@@ -82,7 +82,7 @@
 
 - Prajjwal Panday ([Nichols College](http://www.nichols.edu/academics/faculty/panday-prajjwal/))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/pkp951)
-[![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/pkpanday)
+[![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/prajjwalpanday)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/prajjwalpanday/)
 
 - [Sara Lubkin](https://saralubkin.com/) ([NASA DEVELOP](https://develop.larc.nasa.gov/))
