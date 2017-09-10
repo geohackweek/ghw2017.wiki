@@ -89,6 +89,9 @@
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/prajjwalpanday)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/prajjwalpanday/)
 
+- Sara Loreno ([Ecotrust](https://ecotrust.org/))
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/sloreno)
+
 - [Sara Lubkin](https://saralubkin.com/) ([NASA DEVELOP](https://develop.larc.nasa.gov/))
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/sara-lubkin/ )
 
