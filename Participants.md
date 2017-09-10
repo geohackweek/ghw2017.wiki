@@ -14,6 +14,10 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/albanderson)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/allison-anderson-ba005a8/)
 
+- Ariane Ducellier
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/ArianeDucellier)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/ariane-ducellier-6383a68)
+
 - Chase Dwelle (University of Michigan)
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/chase-dwelle)
 
