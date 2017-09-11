@@ -72,6 +72,9 @@
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/JillDeines)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/jillian-deines-5a03262a/)
 
+- Jimmy Phuong(University of Washington School of Medicine, Dept of Biomedical and Health Informatics)
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/jphuong)
+
 - Mark Conrad ([University of Washington Bothell School of Business](https://www.uwb.edu/business), [Kagglesmith](https://www.meetup.com/Greater-Seattle-Kaggle-Meetup/events/242322643/))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/Marktc1993)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/mark-conrad/)
