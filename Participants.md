@@ -45,6 +45,9 @@
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/HydroHaacker)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/erin-haacker)
 
+- [Johan Nilsson](https://science.jpl.nasa.gov/people/Nilsson/) (NASA Jet Propulsion Laboratory, Caltech)
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/nilssonj)
+
 - [Fernando Paolo](http://fspaolo.net) ([Jet Propulsion Laboratory](https://www.jpl.nasa.gov/), [Caltech](https://www.caltech.edu/))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/fspaolo/)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/fspaolo/)
