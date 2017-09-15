@@ -54,4 +54,6 @@ $ conda env create -f ghw_environment.yml
 
 This will install a conda environment named `geohackenv`. You can use this environment for your vector and raster geospatial work. One thing to note is that this environment is running `python 2.7`.
 
+I you would like to install the conda environment for each tutorial separately, you can go into the tutorial's subfolder and create the environment from `environment.yml` file.
+
 
