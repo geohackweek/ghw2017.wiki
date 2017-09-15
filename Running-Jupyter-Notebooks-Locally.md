@@ -10,6 +10,9 @@ This repo contains all of the materials for GeoHackWeek 2017. In order for us to
 
 ## Installing jupyter notebooks
 
+Instruction to install conda: https://geohackweek.github.io/preliminary/01-conda-tutorial/
+Tutorial for working with conda: https://geohackweek.github.io/Introductory/01-conda-tutorial/
+
 1. Jupyter notebooks can be easily installed within a conda environment. To do this, go ahead and open up your terminal and run the command below. This will install jupyter notebooks and their dependencies.
 
     ```bash
