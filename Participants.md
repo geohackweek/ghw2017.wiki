@@ -45,6 +45,11 @@
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/HydroHaacker)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/erin-haacker)
 
+- [Matt Kenny](https://github.com/mattmakesmaps) ([Tableau Software](https://www.tableau.com/))
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/mattmakesmaps)
+[![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/mattmakesmaps)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/mattmakesmaps)
+
 - [Johan Nilsson](https://science.jpl.nasa.gov/people/Nilsson/) (NASA Jet Propulsion Laboratory, Caltech)
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/nilssonj)
 
